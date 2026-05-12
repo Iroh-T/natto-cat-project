@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Жуж: Великий Лабиринт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="mode-select">
+        <h1>Выбери режим игры</h1>
+        <div class="mode-buttons">
+            <button class="char-card" id="btn-tutorial">
+                <h3 style="font-size: 24px; margin-bottom: 10px;">🎓 Обучение</h3>
+                <p>Узнай основы игры</p>
+            </button>
+            <button class="char-card" id="btn-1p">
+                <h3 style="font-size: 24px; margin-bottom: 10px;">👤 1 Игрок</h3>
+                <p>Стрелочки + E(Z) и Q(X)</p>
+            </button>
+            <button class="char-card" id="btn-2p">
+                <h3 style="font-size: 24px; margin-bottom: 10px;">👥 2 Игрока</h3>
+                <p>Кооператив на одной клавиатуре</p>
+            </button>
+        </div>
+    </div>
+
+    <div id="menu" class="hidden">
+        <h1>Выбери своего Жужа</h1>
+        <h3 id="menu-status" style="color: #f1c40f; margin-top: -5px; margin-bottom: 20px;"></h3>
+        
+        <div class="character-select">
+            <button class="char-card" id="select-wild">
+                <div class="zhuzh-preview wild"><div class="ear-p left"></div><div class="ear-p right"></div><div class="eye-p left"><div class="pupil-p"></div></div><div class="eye-p right"><div class="pupil-p"></div></div></div>
+                <h3>Дикий</h3>
+                <p>Сп. 1: Взрыв (1 🌶️)<br>Сп. 2: Поедание (2 🌶️)</p>
+            </button>
+
+            <button class="char-card" id="select-marsh">
+                <div class="zhuzh-preview marsh"><div class="ear-p left"></div><div class="ear-p right"></div><div class="eye-p left het-y"><div class="pupil-p"></div></div><div class="eye-p right het-b"><div class="pupil-p"></div></div></div>
+                <h3>Маршмелка</h3>
+                <p>Сп. 1: Призрак (1 🌶️)<br>Сп. 2: Хил+Урон (2 🌶️)</p>
+            </button>
+
+            <button class="char-card" id="select-smoke">
+                <div class="zhuzh-preview smoke"><div class="ear-p left"></div><div class="ear-p right"></div><div class="eye-p left"><div class="pupil-p"></div></div><div class="eye-p right"><div class="pupil-p"></div></div></div>
+                <h3>Дымок</h3>
+                <p>Сп. 1: Стан (1 🌶️)<br>Сп. 2: Яд (3 🌶️)</p>
+            </button>
+
+            <button class="char-card" id="select-jiji">
+                <div class="zhuzh-preview jiji"><div class="ear-p left"></div><div class="ear-p right"></div><div class="eye-p left"><div class="pupil-p"></div></div><div class="eye-p right"><div class="pupil-p"></div></div></div>
+                <h3>Джиджи</h3>
+                <p>Сп. 1: Лазер (1 🌶️)<br>Сп. 2: Фантомы (3 🌶️)</p>
+            </button>
+
+            <button class="char-card" id="select-coffeebara">
+                <div class="zhuzh-preview coffeebara"><div class="capy-ear-p left"></div><div class="capy-ear-p right"></div><div class="capy-eye-p left"></div><div class="capy-eye-p right"></div><div class="capy-snout-p"></div></div>
+                <h3>Кофебара</h3>
+                <p>Сп. 1: Кофе (1 🌶️)<br>Пассивка: Беск. ХП от кофе</p>
+            </button>
+        </div>
+    </div>
+
+    <div id="boss-title-card" class="hidden">ЗОЛОТОЙ КРОЛИК</div>
+
+    <div id="boss-ui" class="hidden">
+        <h2 id="boss-name-ui">✨ ЗОЛОТОЙ КРОЛИК ✨</h2>
+        <div id="boss-hp-bar"><div id="boss-hp-fill"></div></div>
+    </div>
+
+    <div id="game-area" class="hidden">
+        <div id="ui-header">
+            <div id="hp-container" style="display:flex; gap: 20px; font-size: 24px; font-weight: bold; color: #e74c3c;">
+                <div id="hp-p1">Игрок 1: ❤️❤️❤️</div>
+                <div id="hp-p2" class="hidden">Игрок 2: ❤️❤️❤️</div>
+            </div>
+            <h2 id="score-text">Счет: <span id="score">0</span> / 30</h2>
+            <div class="abilities-container">
+                <h2 id="ammo-counter">🌶️ Перцы: <span id="ammo">0</span></h2>
+            </div>
+        </div>
+        <div id="camera-view">
+            <div id="game-board"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
